@@ -1,0 +1,12 @@
+{
+  "name": "q1-dashboard",
+  "version": "1.0.0",
+  "description": "Q1 2026 Business Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

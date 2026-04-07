@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Q1 2026 — Business Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">Q1 2026 <span>Dashboard</span></div>
+  <div class="tab active" onclick="switchTab('summary')">&#9733; Summary</div>
+  <div class="tab" onclick="switchTab('dm')">Digital Marketing</div>
+  <div class="tab" onclick="switchTab('cpe')">CPE for Teams</div>
+  <div class="tab" onclick="switchTab('renewals')">CPE Renewals</div>
+  <div class="tab" onclick="switchTab('off')">Offshoring</div>
+  <div class="tright">Jan – Mar 2026</div>
+</div>
+
+<!-- ========== SUMMARY ========== -->
+<div class="page active" id="page-summary">
+  <div class="hero">
+    <div class="hero-txt">
+      <h2>Q1 2026 — Executive Summary</h2>
+      <p>Across all business units · January to March 2026</p>
+    </div>
+    <div class="krow">
+      <div class="kpi"><div class="kpi-v">64</div><div class="kpi-l">Total New Clients</div></div>
+      <div class="kpi"><div class="kpi-v">$41,229</div><div class="kpi-l">CPE Revenue</div></div>
+      <div class="kpi"><div class="kpi-v">39</div><div class="kpi-l">Offshore Clients</div></div>
+      <div class="kpi"><div class="kpi-v">12</div><div class="kpi-l">DM Sign-ups</div></div>
+      <div class="kpi"><div class="kpi-v">76%</div><div class="kpi-l">Avg Retention</div></div>
+    </div>
+  </div>
+
+  <div class="summary-grid">
+    <div class="scard">
+      <div class="scard-lbl">Digital Marketing</div>
+      <div class="scard-val">12</div>
+      <div class="scard-sub">Sign-ups · Jan 3 · Feb 6 · Mar 3</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:60%;background:#378ADD"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">CPE for Teams — New</div>
+      <div class="scard-val">13</div>
+      <div class="scard-sub">$41,229 revenue · 176 users added</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:65%;background:#1D9E75"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">CPE Renewals — Firms</div>
+      <div class="scard-val">28 / 41</div>
+      <div class="scard-sub">Retained across Q1 (68% firm retention)</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:68%;background:#7F77DD"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">CPE Renewals — Users</div>
+      <div class="scard-val">259 / 328</div>
+      <div class="scard-sub">Retained across Q1 (79% user retention)</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:79%;background:#EF9F27"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Offshoring Clients</div>
+      <div class="scard-val">39</div>
+      <div class="scard-sub">Jan 12 · Feb 17 · Mar 10 · 42.5 staff</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:78%;background:#D85A30"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">CRM Referrals (Offshoring)</div>
+      <div class="scard-val">4</div>
+      <div class="scard-sub">Bevin Conrow · Inna Khayut · Luke Smith · Dipan Mann</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:10%;background:#D4537E"></div></div>
+    </div>
+  </div>
+
+  <div class="sec-label"><div class="sec-dot" style="background:#378ADD"></div><h3>Key Highlights</h3></div>
+  <div class="insight-strip">
+    <div class="insight">
+      <div class="insight-icon ii-green">&#128200;</div>
+      <div class="insight-body">
+        <div class="title">MBE CPAs — Largest CPE Deal</div>
+        <div class="sub">70 users · $20,930 revenue · Signed via Calendly in March. Single largest sign-up of Q1.</div>
+      </div>
+    </div>
+    <div class="insight">
+      <div class="insight-icon ii-blue">&#128101;</div>
+      <div class="insight-body">
+        <div class="title">CRM Referral — Top DM Lead Source</div>
+        <div class="sub">8 out of 12 DM sign-ups came through CRM Referral, making it the dominant channel.</div>
+      </div>
+    </div>
+    <div class="insight">
+      <div class="insight-icon ii-amber">&#128197;</div>
+      <div class="insight-body">
+        <div class="title">February — Strongest Offshoring Month</div>
+        <div class="sub">17 clients signed up in February, the highest of any month across all units.</div>
+      </div>
+    </div>
+    <div class="insight">
+      <div class="insight-icon ii-purple">&#128279;</div>
+      <div class="insight-body">
+        <div class="title">Jane Watkins — Largest DM Deal</div>
+        <div class="sub">Multi-brand 3-phase plan across Jane Watkins, Koru & Tax Time Services. Total value: $2,589.</div>
+      </div>
+    </div>
+    <div class="insight">
+      <div class="insight-icon ii-teal">&#128504;</div>
+      <div class="insight-body">
+        <div class="title">February Renewals — Best Retention</div>
+        <div class="sub">94% user retention in February (133/141 users retained). Strongest renewal month of Q1.</div>
+      </div>
+    </div>
+    <div class="insight">
+      <div class="insight-icon ii-coral">&#127760;</div>
+      <div class="insight-body">
+        <div class="title">Saks Global — Non-Accounting Win</div>
+        <div class="sub">45 users · $8,955 · Luxury retail brand — signals expansion beyond traditional CPA client base.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-label"><div class="sec-dot" style="background:#1D9E75"></div><h3>Month-by-Month Breakdown</h3></div>
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Month</th><th>DM Sign-ups</th><th>CPE New Firms</th><th>CPE Revenue</th>
+          <th>CPE Users</th><th>Renewal Firms</th><th>Renewal Users</th>
+          <th>User Retention</th><th>Offshore Clients</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="badge mj">January</span></td><td>3</td><td>6</td>
+          <td style="font-weight:600;color:#1a3c6e">$9,154</td><td>46</td>
+          <td>12 / 19</td><td>78 / 118</td>
+          <td><span class="badge ba">66%</span></td><td>12</td>
+        </tr>
+        <tr>
+          <td><span class="badge mf">February</span></td><td>6</td><td>4</td>
+          <td style="font-weight:600;color:#1a3c6e">$1,791</td><td>9</td>
+          <td>9 / 11</td><td>133 / 141</td>
+          <td><span class="badge bg">94%</span></td><td>17</td>
+        </tr>
+        <tr>
+          <td><span class="badge mm">March</span></td><td>3</td><td>3</td>
+          <td style="font-weight:600;color:#1a3c6e">$30,880</td><td>120</td>
+          <td>7 / 11</td><td>48 / 69</td>
+          <td><span class="badge ba">70%</span></td><td>10</td>
+        </tr>
+        <tr style="background:#f0f4f8;font-weight:600">
+          <td>Q1 Total</td><td>12</td><td>13</td>
+          <td style="color:#1a3c6e">$41,825</td><td>175</td>
+          <td>28 / 41</td><td>259 / 328</td>
+          <td><span class="badge bt">79%</span></td><td>39</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========== DIGITAL MARKETING ========== -->
+<div class="page" id="page-dm">
+  <div class="hero">
+    <div class="hero-txt"><h2>Digital Marketing</h2><p>Client sign-ups · Q1 2026</p></div>
+    <div class="krow">
+      <div class="kpi"><div class="kpi-v">12</div><div class="kpi-l">Total Clients</div></div>
+      <div class="kpi"><div class="kpi-v">3</div><div class="kpi-l">January</div></div>
+      <div class="kpi"><div class="kpi-v">6</div><div class="kpi-l">February</div></div>
+      <div class="kpi"><div class="kpi-v">3</div><div class="kpi-l">March</div></div>
+      <div class="kpi"><div class="kpi-v">8</div><div class="kpi-l">CRM Referrals</div></div>
+    </div>
+  </div>
+  <div class="summary-grid" style="margin-bottom:18px">
+    <div class="scard"><div class="scard-lbl">Top Lead Source</div><div class="scard-val" style="font-size:18px">CRM Referral</div><div class="scard-sub">8 of 12 sign-ups</div></div>
+    <div class="scard"><div class="scard-lbl">Largest Deal</div><div class="scard-val" style="font-size:18px">$2,589</div><div class="scard-sub">Jane Watkins Group (3-brand plan)</div></div>
+    <div class="scard"><div class="scard-lbl">All Statuses</div><div class="scard-val" style="font-size:18px">Signed Up</div><div class="scard-sub">100% sign-up rate across all clients</div></div>
+  </div>
+  <div class="controls">
+    <div class="sw"><span class="si">&#128269;</span><input type="text" id="dm-s" placeholder="Search name, firm, service…" oninput="ft('dm')"></div>
+    <select id="dm-m" onchange="ft('dm')">
+      <option value="">All Months</option><option>January</option><option>February</option><option>March</option>
+    </select>
+    <select id="dm-src" onchange="ft('dm')">
+      <option value="">All Lead Sources</option>
+      <option>Referral (Shawn)</option><option>CRM Referral</option>
+      <option>Webinars</option><option>AAM Conference 2025</option><option>Direct Calendly</option>
+    </select>
+    <div class="cnt" id="dm-cnt">Showing 12 rows</div>
+  </div>
+  <div class="tw">
+    <table id="dm-tbl">
+      <thead><tr>
+        <th onclick="st('dm',0)">Firm Name<span class="si2"></span></th>
+        <th onclick="st('dm',1)">Contact Name<span class="si2"></span></th>
+        <th onclick="st('dm',2)">Month<span class="si2"></span></th>
+        <th onclick="st('dm',3)">Signup Date<span class="si2"></span></th>
+        <th onclick="st('dm',4)">Lead Source<span class="si2"></span></th>
+        <th>Services / Package</th>
+        <th onclick="st('dm',6)">Status<span class="si2"></span></th>
+      </tr></thead>
+      <tbody id="dm-b"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========== CPE ========== -->
+<div class="page" id="page-cpe">
+  <div class="hero">
+    <div class="hero-txt"><h2>CPE for Teams — New Sign-ups</h2><p>Q1 2026</p></div>
+    <div class="krow">
+      <div class="kpi"><div class="kpi-v">13</div><div class="kpi-l">Firms</div></div>
+      <div class="kpi"><div class="kpi-v" id="cpe-rv">$41,229</div><div class="kpi-l">Revenue</div></div>
+      <div class="kpi"><div class="kpi-v" id="cpe-usr">176</div><div class="kpi-l">Users Added</div></div>
+      <div class="kpi"><div class="kpi-v">6</div><div class="kpi-l">January</div></div>
+      <div class="kpi"><div class="kpi-v">4</div><div class="kpi-l">February</div></div>
+      <div class="kpi"><div class="kpi-v">3</div><div class="kpi-l">March</div></div>
+    </div>
+  </div>
+  <div class="summary-grid" style="margin-bottom:18px">
+    <div class="scard"><div class="scard-lbl">Largest Deal</div><div class="scard-val">$20,930</div><div class="scard-sub">MBE CPAs · 70 users · March</div></div>
+    <div class="scard"><div class="scard-lbl">Avg Revenue/Firm</div><div class="scard-val">$3,172</div><div class="scard-sub">Across all 13 sign-ups</div></div>
+    <div class="scard"><div class="scard-lbl">Top Org Type</div><div class="scard-val" style="font-size:18px">CPA Firm</div><div class="scard-sub">8 of 13 sign-ups</div></div>
+    <div class="scard"><div class="scard-lbl">Top Source</div><div class="scard-val" style="font-size:18px">Email / Auto</div><div class="scard-sub">Dominant inbound channels</div></div>
+  </div>
+  <div class="controls">
+    <div class="sw"><span class="si">&#128269;</span><input type="text" id="cpe-s" placeholder="Search firm, admin, source…" oninput="ft('cpe')"></div>
+    <select id="cpe-m" onchange="ft('cpe')">
+      <option value="">All Months</option><option>January</option><option>February</option><option>March</option>
+    </select>
+    <select id="cpe-t" onchange="ft('cpe')">
+      <option value="">All Org Types</option>
+      <option>CPA Firm</option><option>Advisory Firm</option>
+      <option>Govt. Department</option><option>Lending Company</option><option>Luxury Retail Brand</option>
+    </select>
+    <div class="cnt" id="cpe-cnt">Showing 13 rows</div>
+  </div>
+  <div class="tw">
+    <table id="cpe-tbl">
+      <thead><tr>
+        <th onclick="st('cpe',0)">Month<span class="si2"></span></th>
+        <th onclick="st('cpe',1)">Firm Name<span class="si2"></span></th>
+        <th onclick="st('cpe',2)">Admin Name<span class="si2"></span></th>
+        <th onclick="st('cpe',3)">Org Type<span class="si2"></span></th>
+        <th onclick="st('cpe',4)">Users<span class="si2"></span></th>
+        <th onclick="st('cpe',5)">Amount<span class="si2"></span></th>
+        <th onclick="st('cpe',6)">Source<span class="si2"></span></th>
+        <th onclick="st('cpe',7)">Plan<span class="si2"></span></th>
+      </tr></thead>
+      <tbody id="cpe-b"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========== RENEWALS ========== -->
+<div class="page" id="page-renewals">
+  <div class="hero">
+    <div class="hero-txt"><h2>CPE for Teams — Renewals</h2><p>Q1 2026 · Firm &amp; User Retention</p></div>
+    <div class="krow">
+      <div class="kpi"><div class="kpi-v">41</div><div class="kpi-l">Firms Scheduled</div></div>
+      <div class="kpi"><div class="kpi-v">28</div><div class="kpi-l">Firms Retained</div></div>
+      <div class="kpi"><div class="kpi-v">328</div><div class="kpi-l">Users Scheduled</div></div>
+      <div class="kpi"><div class="kpi-v">259</div><div class="kpi-l">Users Retained</div></div>
+      <div class="kpi"><div class="kpi-v">79%</div><div class="kpi-l">Avg User Retention</div></div>
+    </div>
+  </div>
+  <div class="summary-grid" style="margin-bottom:18px">
+    <div class="scard">
+      <div class="scard-lbl">Best Month (Users)</div><div class="scard-val">February</div>
+      <div class="scard-sub">94% user retention — 133 of 141</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:94%;background:#1D9E75"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Weakest Month (Users)</div><div class="scard-val">January</div>
+      <div class="scard-sub">66% user retention — 78 of 118</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:66%;background:#EF9F27"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Firms Lost Q1</div><div class="scard-val">13</div>
+      <div class="scard-sub">Out of 41 scheduled for renewal</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:32%;background:#E24B4A"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Users Lost Q1</div><div class="scard-val">69</div>
+      <div class="scard-sub">Out of 328 scheduled for renewal</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:21%;background:#E24B4A"></div></div>
+    </div>
+  </div>
+  <div class="tw">
+    <table class="rtable">
+      <thead>
+        <tr>
+          <th>Month</th><th>Firms Scheduled</th><th>Firms Retained</th><th>Firm Retention</th>
+          <th>Users Scheduled</th><th>Users Retained</th><th>Users Lost</th><th>User Retention</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="badge mj">January</span></td>
+          <td>19</td><td>12</td>
+          <td><span class="badge ba">63%</span><div class="prog"><div class="prog-f" style="width:63%;background:#EF9F27"></div></div></td>
+          <td>118</td><td>78</td><td style="color:#E24B4A;font-weight:600">40</td>
+          <td><span class="badge ba">66%</span><div class="prog"><div class="prog-f" style="width:66%;background:#EF9F27"></div></div></td>
+        </tr>
+        <tr>
+          <td><span class="badge mf">February</span></td>
+          <td>11</td><td>9</td>
+          <td><span class="badge bg">82%</span><div class="prog"><div class="prog-f" style="width:82%;background:#1D9E75"></div></div></td>
+          <td>141</td><td>133</td><td style="color:#E24B4A;font-weight:600">8</td>
+          <td><span class="badge bg">94%</span><div class="prog"><div class="prog-f" style="width:94%;background:#1D9E75"></div></div></td>
+        </tr>
+        <tr>
+          <td><span class="badge mm">March</span></td>
+          <td>11</td><td>7</td>
+          <td><span class="badge ba">64%</span><div class="prog"><div class="prog-f" style="width:64%;background:#EF9F27"></div></div></td>
+          <td>69</td><td>48</td><td style="color:#E24B4A;font-weight:600">21</td>
+          <td><span class="badge ba">70%</span><div class="prog"><div class="prog-f" style="width:70%;background:#EF9F27"></div></div></td>
+        </tr>
+        <tr style="background:#eef4ff">
+          <td><strong>Q1 Total</strong></td>
+          <td><strong>41</strong></td><td><strong>28</strong></td>
+          <td><span class="badge bt">68%</span><div class="prog"><div class="prog-f" style="width:68%;background:#378ADD"></div></div></td>
+          <td><strong>328</strong></td><td><strong>259</strong></td><td style="color:#E24B4A;font-weight:700">69</td>
+          <td><span class="badge bt">79%</span><div class="prog"><div class="prog-f" style="width:79%;background:#378ADD"></div></div></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ========== OFFSHORING ========== -->
+<div class="page" id="page-off">
+  <div class="hero">
+    <div class="hero-txt"><h2>Offshoring</h2><p>Staff placement pipeline · Q1 2026</p></div>
+    <div class="krow">
+      <div class="kpi"><div class="kpi-v" id="off-tot">39</div><div class="kpi-l">Total Clients</div></div>
+      <div class="kpi"><div class="kpi-v">12</div><div class="kpi-l">January</div></div>
+      <div class="kpi"><div class="kpi-v">17</div><div class="kpi-l">February</div></div>
+      <div class="kpi"><div class="kpi-v">10</div><div class="kpi-l">March</div></div>
+      <div class="kpi"><div class="kpi-v" id="off-stf">42.5</div><div class="kpi-l">Total Staff</div></div>
+      <div class="kpi"><div class="kpi-v">4</div><div class="kpi-l">CRM Referrals</div></div>
+    </div>
+  </div>
+  <div class="summary-grid" style="margin-bottom:18px">
+    <div class="scard">
+      <div class="scard-lbl">Top Category</div><div class="scard-val" style="font-size:18px">Full Time</div>
+      <div class="scard-sub">21 of 39 clients</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:54%;background:#378ADD"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Top Firm Type</div><div class="scard-val" style="font-size:18px">Acctg &amp; Tax</div>
+      <div class="scard-sub">26 of 39 clients</div>
+      <div class="scard-bar"><div class="scard-bar-fill" style="width:67%;background:#1D9E75"></div></div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">Top Lead Source</div><div class="scard-val" style="font-size:18px">Web Inquiry</div>
+      <div class="scard-sub">Most common single source</div>
+    </div>
+    <div class="scard">
+      <div class="scard-lbl">International</div><div class="scard-val">2</div>
+      <div class="scard-sub">Canada clients (Jovan Stojanovic, Jonathon Duhamel)</div>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="sw"><span class="si">&#128269;</span><input type="text" id="off-s" placeholder="Search name, firm, source…" oninput="ft('off')"></div>
+    <select id="off-m" onchange="ft('off')">
+      <option value="">All Months</option><option>January</option><option>February</option><option>March</option>
+    </select>
+    <select id="off-c" onchange="ft('off')">
+      <option value="">All Categories</option>
+      <option>Full Time</option><option>Outsourcing</option><option>Part Time</option>
+      <option>FT+Outsourcing</option><option>Full Time+Outsourcing</option>
+    </select>
+    <select id="off-f" onchange="ft('off')">
+      <option value="">All Firm Types</option>
+      <option>CPA Firm</option><option>Accounting & Tax Firm</option><option>MRF Firm</option><option>Business</option>
+    </select>
+    <select id="off-co" onchange="ft('off')">
+      <option value="">All Countries</option><option>USA</option><option>Canada</option>
+    </select>
+    <select id="off-cr" onchange="ft('off')">
+      <option value="">CRM: All</option>
+      <option value="Yes">CRM Referral: Yes</option><option value="NA">CRM Referral: No</option>
+    </select>
+    <div class="cnt" id="off-cnt">Showing 39 rows</div>
+  </div>
+  <div class="tw">
+    <table id="off-tbl">
+      <thead><tr>
+        <th onclick="st('off',0)">#<span class="si2"></span></th>
+        <th onclick="st('off',1)">Month<span class="si2"></span></th>
+        <th onclick="st('off',2)">Client Name<span class="si2"></span></th>
+        <th onclick="st('off',3)">Company<span class="si2"></span></th>
+        <th onclick="st('off',4)">Country<span class="si2"></span></th>
+        <th onclick="st('off',5)">Category<span class="si2"></span></th>
+        <th onclick="st('off',6)">Lead Source<span class="si2"></span></th>
+        <th onclick="st('off',7)">Staff<span class="si2"></span></th>
+        <th onclick="st('off',8)">Firm Type<span class="si2"></span></th>
+        <th onclick="st('off',9)">CRM Ref<span class="si2"></span></th>
+      </tr></thead>
+      <tbody id="off-b"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
